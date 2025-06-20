@@ -1,1 +1,1 @@
-# Edubot-LMS-VIT
+# edubot-lms-test-lbrc
